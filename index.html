@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fire vs Water</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🔥 Fire vs Water 💧</h1>
+    <div class="rules">
+      <h2>Game Rules</h2>
+      <ul>
+        <li>Players take turns placing Fire or Water.</li>
+        <li>If 3 of one element surround the other (up/down/left/right), it gets quenched.</li>
+        <li>First to quench 3 opponent pieces wins!</li>
+        <li>Use power-ups wisely!</li>
+      </ul>
+    </div>
+    <div class="scoreboard">
+      <p>🔥 Fire: <span id="fireScore">0</span></p>
+      <p>💧 Water: <span id="waterScore">0</span></p>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="controls">
+      <button onclick="resetGame()">Reset Game</button>
+      <button onclick="toggleAI()">Toggle AI</button>
+    </div>
+    <audio id="quenchSound" src="https://www.soundjay.com/button/sounds/button-16.mp3"></audio>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
